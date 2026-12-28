@@ -272,8 +272,8 @@ archived code.
 
 **Paper:**
 
-> [Author list]. [full paper title]. [Journal]
-> (2026). https://doi.org/[paper-DOI]
+> Mueller, V., Yadav, J., Farnsworth, A., Hilberdink, C. E., Gershov, S., Oermann, E. K., Wall, S. P., Shalev, A. Y., & Schultebraucks, K. (2026). LLM ensemble PREVIA predicts future PTSD risk from emergency department trauma narratives with expert-level accuracy. *Nature Communications*, *17*, 11118.
+> https://doi.org/10.1038/s41467-026-78768-3
 
 **Code (this repository):**
 
